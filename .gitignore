@@ -1,0 +1,78 @@
+# ============================================================
+# pcloud-safe-deduplication
+# Public repository safety exclusions
+# ============================================================
+
+# Private audit data
+private/
+audit/
+raw/
+output/
+results/
+
+# Real inventories and operational datasets
+*pcloud-inventory*.csv
+*inventory*.csv
+*hashes*.csv
+*live-validation*.csv
+*deletion-manifest*.csv
+*deletion-results*.csv
+*review-proposal*.csv
+*duplicate-groups*.csv
+*exact-duplicates*.csv
+*manual-review*.csv
+
+# Operational logs and summaries
+*.log
+*execution*.txt
+*summary*.txt
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.old
+*.backup
+*~
+~$*
+
+# PowerShell transient files
+*.clixml
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Secrets / credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials.*
+secrets.*
+
+# Large binary / archive material
+*.pst
+*.ost
+*.edb
+*.mbox
+*.vhd
+*.vhdx
+*.iso
+*.zip
+*.7z
+*.rar
+
+# Explicit private pCloud audit names
+PCloudAudit/
+pcloud-inventory.csv
+phase*-deletion-results*.csv
+phase*-deletion-execution*.log

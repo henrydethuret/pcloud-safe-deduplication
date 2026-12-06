@@ -76,3 +76,17 @@ PCloudAudit/
 pcloud-inventory.csv
 phase*-deletion-results*.csv
 phase*-deletion-execution*.log
+
+# Additional sensitive files
+*.db
+*.sqlite
+*.sqlite3
+*.cer
+*.kdbx
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+

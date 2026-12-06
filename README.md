@@ -169,3 +169,17 @@ The project follows one central rule:
 
 No file should progress toward deletion solely because its name, path, file size, or an automated heuristic suggests that it is redundant.
 
+
+---
+## Historical Results (November 2026)
+Historical execution logs record 754 successful deletions across 754 distinct file paths, representing approximately 287.37 GB of deleted file data. These are historical recorded results, not independently verified current storage savings.
+
+## Safety and Limitations
+This repository preserves historical PowerShell scripts for documentation and educational purposes. The scripts are NOT production-ready or currently validated.
+
+Known limitations include possible replacement of generated validation reports during repeated runs. Use separate output directories and preserve all audit evidence.
+
+The public repository excludes private inventories, deletion manifests, execution logs and personal data. The complete historical deletion-execution workflow is not included.
+
+Do not run these scripts against production data without reviewing the code, testing with disposable files and independently validating all operations.
+
